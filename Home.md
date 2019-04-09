@@ -20,5 +20,3 @@ Welcome to the SSW345-CoffeeMachine wiki!
 # Whenever You Sit Down
  - `git pull` to get the latest changes
  - Check your branch with `git status`
-# If You Make a Mistake or Have a Question
- - Ask me on GroupMe
